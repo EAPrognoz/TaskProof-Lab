@@ -1,6 +1,6 @@
 # TaskProof Lab — runnable episode examples
 
-Small, reproducible examples accompanying practical office-automation videos from TaskProof Lab. Every input is synthetic tutorial data. The Python scripts use only the standard library and keep source CSVs unchanged; Episode 003 creates verified copies in a separate output folder when explicitly applied. Episodes 053 and 054 use LibreOffice Writer and a local browser, respectively.
+Small, reproducible examples accompanying practical office-automation videos from TaskProof Lab. Every input is synthetic tutorial data. The Python scripts use only the standard library and keep source CSVs unchanged; Episode 003 creates verified copies in a separate output folder when explicitly applied. Episodes 053, 054, and 056 use LibreOffice Writer, a local browser, and Google Sheets, respectively.
 
 ## Episodes
 
@@ -23,12 +23,13 @@ Small, reproducible examples accompanying practical office-automation videos fro
 | [053 — Compare document versions](episode-053/TaskProof_EP053_Practice_LibreOffice_v3.zip) | [Watch Episode 053](https://youtu.be/8SdcCQZuAYQ) | Use LibreOffice Writer to compare two fictional DOCX documents without overwriting the originals. |
 | [054 — Convert UTC timestamps to local dates](episode-054/EP054_Event_Log_Practice_v3.zip) | [Watch Episode 054](https://youtu.be/vZxA4iEWn3Q) | Compare fixed-offset local dates, retain UTC ordering, and download a CSV; no time-zone or DST lookup. |
 | [055 — Draw weekly orders chart](episode-055/EP055_Weekly_Orders_Practice_v2.zip) | [Watch Episode 055](https://youtu.be/kDWhW7Kpivw) | Compare complete and partial weeks with synthetic daily orders and a review queue. |
+| [056 — Preserve leading zeros in CSV imports](episode-056/EP056_Practice_v1.zip) | [Watch Episode 056](https://youtu.be/ahFo24DUImQ) | Compare two Google Sheets import settings, preserve distinct employee IDs, and convert only expense amounts with VALUE. |
 
 ## Requirements
 
 - Python 3.9 or newer for most Python examples; use the episode-specific minimum (EP055 requires Python 3.11+).
 - No third-party Python packages.
-- EP053: LibreOffice Writer; EP054: a modern desktop browser.
+- EP053: LibreOffice Writer; EP054: a modern desktop browser; EP056: Google Sheets.
 
 For an episode linked to a ZIP, download and extract the archive first. Follow that episode's README, including its exact inputs, platform notes and output directory. For the unpacked examples, run the commands from their episode directories; use the included expected outputs to check the sample results.
 
