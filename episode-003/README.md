@@ -1,6 +1,8 @@
 # Episode 003 — Plan file renames safely
 
-**Public video:** [https://youtu.be/i5x9uyzZqfI](https://youtu.be/i5x9uyzZqfI)
+**Public video (HD):** [https://youtu.be/zCtjZF3oX9s](https://youtu.be/zCtjZF3oX9s)
+
+**Earlier release (archive):** [https://youtu.be/i5x9uyzZqfI](https://youtu.be/i5x9uyzZqfI)
 
 Companion example for **“Plan File Renames Safely with Python | Dry-Run Manifest & Collision Checks.”** It turns a two-column CSV mapping into a reviewable dry-run manifest, blocks duplicate destinations and unsafe or missing inputs, and can copy validated files to a separate folder while preserving the originals.
 
