@@ -1,6 +1,6 @@
 # TaskProof Lab — runnable episode examples
 
-Small, reproducible examples accompanying practical office-automation videos from TaskProof Lab. Every input is synthetic tutorial data. The Python scripts use only the standard library and keep source CSVs unchanged; Episode 003 creates verified copies in a separate output folder when explicitly applied. Episodes 053, 054, 056, 057, and 058 use LibreOffice Writer, a local browser, and Google Sheets.
+Small, reproducible examples accompanying practical office-automation videos from TaskProof Lab. Every input is synthetic tutorial data. The Python scripts use only the standard library and keep source CSVs unchanged; Episode 003 creates verified copies in a separate output folder when explicitly applied. Episodes 053, 054, 056, 057, 058, and 059 use LibreOffice Writer, a local browser, and Google Sheets.
 
 ## Episodes
 
@@ -26,12 +26,13 @@ Small, reproducible examples accompanying practical office-automation videos fro
 | [056 — Preserve leading zeros in CSV imports](episode-056/EP056_Practice_v1.zip) | [Watch Episode 056](https://youtu.be/ahFo24DUImQ) | Compare two Google Sheets import settings, preserve distinct employee IDs, and convert only expense amounts with VALUE. |
 | [057 — Export a complete Google Sheets PDF](episode-057/EP057_Practice_v1.zip) | [Watch Episode 057](https://youtu.be/pDibW4ga6Z0) | Compare selected-cells and current-sheet exports, preserve the Next Action column, repeat headers and verify the final saved PDF. |
 | [058 — Fix a pivot table that hides new categories](episode-058/EP058_Practice_v1.zip) | [Watch Episode 058](https://youtu.be/83S8TMb8xeY) | Compare a saved value list with a prefix condition, prove pivot updates, and verify that new in-range locations appear automatically. |
+| [059 — Catch duplicate SKUs before XLOOKUP returns a price](episode-059/README.md) | Publication pending | Compare first-match results across source row orders and use COUNTIF to hold duplicate SKUs, distinguish missing and blank keys, and preserve zero prices. |
 
 ## Requirements
 
 - Python 3.9 or newer for most Python examples; use the episode-specific minimum (EP055 requires Python 3.11+).
 - No third-party Python packages.
-- EP053: LibreOffice Writer; EP054: a modern desktop browser; EP056, EP057, and EP058: Google Sheets.
+- EP053: LibreOffice Writer; EP054: a modern desktop browser; EP056, EP057, EP058, and EP059: Google Sheets.
 
 For an episode linked to a ZIP, download and extract the archive first. Follow that episode's README, including its exact inputs, platform notes and output directory. For the unpacked examples, run the commands from their episode directories; use the included expected outputs to check the sample results.
 
